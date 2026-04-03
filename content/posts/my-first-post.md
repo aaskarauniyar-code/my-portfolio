@@ -1,6 +1,6 @@
 ---
 
-title: "My First Post"
+title: "My Updated First Post"
 
 date: 2026-04-03
 
